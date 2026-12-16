@@ -1,7 +1,7 @@
 url: https://rescuetablet.de
-status: up
-code: 200
-responseTime: 3580
-lastUpdated: 2026-12-15T23:03:01.489Z
+status: down
+code: 500
+responseTime: 798
+lastUpdated: 2026-12-16T15:44:17.436Z
 startTime: 2023-10-26T16:17:22.799Z
 generator: Upptime <https://github.com/upptime/upptime>

@@ -4,17 +4,17 @@
     "url": "https://rescuetablet.de",
     "icon": "https://icons.duckduckgo.com/ip3/rescuetablet.de.ico",
     "slug": "homepage",
-    "status": "down",
+    "status": "up",
     "uptime": "99.54%",
-    "uptimeDay": "99.43%",
-    "uptimeWeek": "91.77%",
-    "uptimeMonth": "94.22%",
+    "uptimeDay": "98.88%",
+    "uptimeWeek": "91.69%",
+    "uptimeMonth": "94.20%",
     "uptimeYear": "98.57%",
-    "time": 2396,
-    "timeDay": 4106,
-    "timeWeek": 3028,
-    "timeMonth": 3666,
-    "timeYear": 2547,
+    "time": 2398,
+    "timeDay": 3860,
+    "timeWeek": 3034,
+    "timeMonth": 3656,
+    "timeYear": 2548,
     "dailyMinutesDown": {
       "2026-01-13": 42,
       "2026-02-15": 23,
@@ -50,7 +50,7 @@
       "2026-12-15": 9,
       "2026-12-17": 27,
       "2026-12-16": 496,
-      "2026-12-18": 8
+      "2026-12-18": 16
     }
   },
   {

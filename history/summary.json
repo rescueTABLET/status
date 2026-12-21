@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/rescuetablet.de.ico",
     "slug": "homepage",
     "status": "down",
-    "uptime": "99.55%",
-    "uptimeDay": "99.28%",
+    "uptime": "99.54%",
+    "uptimeDay": "96.35%",
     "uptimeWeek": "93.76%",
-    "uptimeMonth": "94.19%",
-    "uptimeYear": "98.57%",
+    "uptimeMonth": "94.10%",
+    "uptimeYear": "98.56%",
     "time": 2421,
     "timeDay": 3481,
     "timeWeek": 3409,
@@ -51,7 +51,8 @@
       "2026-12-17": 27,
       "2026-12-16": 496,
       "2026-12-18": 8,
-      "2026-12-20": 10
+      "2026-12-20": 49,
+      "2026-12-21": 4
     }
   },
   {
